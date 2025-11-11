@@ -1,0 +1,17 @@
+{
+  "name": "sigmachi-asu-website",
+  "version": "1.0.0",
+  "description": "Sigma Chi at Arizona State University website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["sigmachi", "asu", "fraternity"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
